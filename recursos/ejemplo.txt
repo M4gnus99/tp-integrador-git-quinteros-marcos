@@ -13,3 +13,14 @@ git branch: muestra las ramas existentes.
 git push: envía los cambios al repositorio remoto.
 
 git pull: obtiene e integra los cambios del repositorio remoto.
+
+## Trabajo con ramas
+
+Las ramas permiten trabajar en modificaciones independientes sin alterar directamente la rama principal.
+
+Comandos principales:
+
+- `git branch`: muestra las ramas existentes.
+- `git switch -c nombre-rama`: crea una rama y cambia a ella.
+- `git switch main`: permite regresar a la rama principal.
+- `git merge nombre-rama`: integra los cambios de otra rama.
