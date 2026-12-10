@@ -42,3 +42,9 @@ Marcos Quinteros
 El uso de Git permite mantener un registro organizado de los cambios realizados en un proyecto. Esto facilita recuperar versiones anteriores, identificar modificaciones y trabajar de manera ordenada.
 
 GitHub complementa esta herramienta permitiendo almacenar repositorios de forma remota y compartir proyectos con otras personas.
+
+## Trabajo con ramas y colaboración
+
+El trabajo con ramas permite desarrollar nuevas funcionalidades o realizar mejoras sin modificar directamente la versión principal del proyecto.
+
+Mediante GitHub, estas modificaciones pueden compartirse y revisarse utilizando Pull Requests antes de integrarse a la rama principal.
