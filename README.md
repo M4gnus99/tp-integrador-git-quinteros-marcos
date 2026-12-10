@@ -35,3 +35,10 @@ Aplicar los conocimientos adquiridos durante el curso para organizar archivos, r
 ## Autor
 
 Marcos Quinteros
+
+
+## Importancia del control de versiones
+
+El uso de Git permite mantener un registro organizado de los cambios realizados en un proyecto. Esto facilita recuperar versiones anteriores, identificar modificaciones y trabajar de manera ordenada.
+
+GitHub complementa esta herramienta permitiendo almacenar repositorios de forma remota y compartir proyectos con otras personas.
