@@ -1,0 +1,15 @@
+EJEMPLO DE COMANDOS GIT
+
+git status: consulta el estado del repositorio.
+
+git add .: prepara todos los cambios para el próximo commit.
+
+git commit -m "mensaje": registra los cambios preparados.
+
+git log: muestra el historial de commits.
+
+git branch: muestra las ramas existentes.
+
+git push: envía los cambios al repositorio remoto.
+
+git pull: obtiene e integra los cambios del repositorio remoto.

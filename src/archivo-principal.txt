@@ -1,0 +1,7 @@
+PROYECTO: INTRODUCCIÓN A GIT Y GITHUB
+
+Este archivo representa el contenido principal del proyecto.
+
+Su finalidad es reunir información básica sobre el control de versiones y la gestión de repositorios digitales.
+
+Git permite mantener un historial de modificaciones y GitHub facilita la publicación y colaboración sobre los proyectos.

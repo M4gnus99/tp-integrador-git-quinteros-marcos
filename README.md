@@ -1,0 +1,37 @@
+# Trabajo Práctico Integrador - Git y GitHub
+
+## Descripción
+
+Este proyecto forma parte del Trabajo Práctico Integrador del curso Introducción a Git y GitHub para la Gestión de Proyectos Digitales.
+
+El repositorio contiene documentación y ejemplos básicos sobre el uso de Git y GitHub.
+
+## Objetivo
+
+Aplicar los conocimientos adquiridos durante el curso para organizar archivos, registrar cambios, administrar versiones y publicar proyectos mediante Git y GitHub.
+
+## Estructura del repositorio
+
+- `docs/`: contiene notas y documentación del proyecto.
+- `recursos/`: contiene ejemplos y recursos relacionados con Git.
+- `src/`: contiene los archivos principales del proyecto.
+- `README.md`: presenta y describe el repositorio.
+- `ENTREGA.md`: registra los comandos utilizados y el proceso de desarrollo.
+
+## Comandos principales utilizados
+
+- `git init`
+- `git status`
+- `git add`
+- `git commit`
+- `git log`
+- `git branch`
+- `git switch`
+- `git merge`
+- `git push`
+- `git pull`
+- `git clone`
+
+## Autor
+
+Marcos Quinteros
