@@ -48,3 +48,12 @@ GitHub complementa esta herramienta permitiendo almacenar repositorios de forma 
 El trabajo con ramas permite desarrollar nuevas funcionalidades o realizar mejoras sin modificar directamente la versión principal del proyecto.
 
 Mediante GitHub, estas modificaciones pueden compartirse y revisarse utilizando Pull Requests antes de integrarse a la rama principal.
+
+## Flujo de trabajo utilizado
+
+1. Crear el repositorio local con `git init`.
+2. Registrar los cambios mediante `git add` y `git commit`.
+3. Crear ramas para trabajar en modificaciones independientes.
+4. Integrar los cambios mediante `git merge`.
+5. Publicar las ramas en GitHub con `git push`.
+6. Proponer modificaciones mediante Pull Requests.
